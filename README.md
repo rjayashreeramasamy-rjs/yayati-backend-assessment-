@@ -114,4 +114,4 @@ DB_SYNC=true
 
 ## Author
 
-Developed by **Rajesh S** as part of the Yayati Backend Developer Assessment.
+Developed by **Jayashree R** as part of the Yayati Backend Developer Assessment.
